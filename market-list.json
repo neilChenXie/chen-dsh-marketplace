@@ -1,0 +1,40 @@
+{
+  "title": { "en": "Chen's DSH Plugin Market", "zh": "晨的 DSH 插件市场" },
+  "description": {
+    "en": "Personal DSH bundles published as git-installable packages.",
+    "zh": "个人 DSH 组合包市场：技能以 git 包形式发布，市场只维护清单。"
+  },
+  "metadata": {
+    "categories": {
+      "workflow": { "title": { "en": "Workflows", "zh": "工作流" } },
+      "toolkit": { "title": { "en": "Toolkit", "zh": "工具集" } }
+    },
+    "labels": {
+      "skills": { "title": { "en": "Skills", "zh": "技能" } },
+      "plugins": { "title": { "en": "Plugins", "zh": "插件" } }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-browser",
+      "title": { "en": "All Agent Browser Control", "zh": "全智能体浏览器控制桥" },
+      "description": {
+        "en": "DSH-side browser bridge that drives your logged-in Chrome / Edge through the All Agent Browser Control extension, exposing 30 browser_* tools. No skills bundled; the companion extension must be loaded in the browser.",
+        "zh": "DSH 侧浏览器桥：通过 All Agent Browser Control 扩展驱动已登录的 Chrome / Edge，提供 30 个 browser_* 工具。不含技能，需先加载配套浏览器扩展。"
+      },
+      "icon": "icons/dsh-browser.png",
+      "author": "谢晨",
+      "homepage": "https://gitee.com/xiechen121/all-agent-one-browser",
+      "repository": {
+        "url": "https://gitee.com/xiechen121/all-agent-one-browser",
+        "directory": "agents/dsh/dsh-browser-control"
+      },
+      "ref": "main",
+      "metadata": {
+        "category": "toolkit",
+        "labels": ["plugins"],
+        "keywords": ["browser", "automation", "dsh-plugin"]
+      }
+    }
+  ]
+}

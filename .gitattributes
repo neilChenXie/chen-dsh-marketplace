@@ -1,0 +1,2 @@
+# 工作区 core.autocrlf=true，脚本必须保持 LF，否则 WSL 里 bash 会因 \r 报错
+*.sh text eol=lf
